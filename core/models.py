@@ -3,7 +3,6 @@ from decimal import Decimal
 # чтобы без инит
 @dataclass
 class Item:
-
     price_cny: Decimal
     name: str
     pokursu: Decimal
